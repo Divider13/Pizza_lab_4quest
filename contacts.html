@@ -3,9 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contacts</title>
 </head>
 <body>
-    <img src="images/404_oshibka_seo.jpg"
+    <h3>Лучшая пицца в вашем городе</h3>
+    <label>Карта сайта:</label>
+    <ul>
+      <li>
+        <a href="index.html">Главная страница</a>
+      </li>
+      <li>
+        <a href="menu.html">Меню</a>
+      </li>
+      <li>
+        <a href="contacts.html">Контакты</a>
+    </ul></label>
+
+    <h1>Наши Контакты</h1>
+
+    <section>
+        <h2>Информация для связи</h2>
+        <p><strong>Адрес:</strong> г. Ярославль, ул. Примерная, д. 10</p>
+        <p><strong>Телефон:</strong> <a href="tel:+71234567890">+7 (123) 456-78-90</a></p>
+        <p><strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a></p>
+        <p><strong>Часы работы:</strong> Ежедневно с 10:00 до 22:00</p>
+    </section>
+
+    <section>
+        <h2>Напишите нам</h2>
+        <form action="#" method="POST">
+            <label for="name">Ваше имя:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            
+            <label for="email">Ваш Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="message">Сообщение:</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea><br><br>
+            
+            <button type="submit">Отправить сообщение</button>
+        </form>
+    </section>
+
+
 </body>
 </html>
